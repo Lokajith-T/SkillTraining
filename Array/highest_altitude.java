@@ -1,13 +1,13 @@
 class Solution {
     public int largestAltitude(int[] gain) {
-        int maxAltitude = 0;
-        int currentAltitude = 0;
-        
-        for (int i = 0; i < gain.length; i++) {
-            currentAltitude += gain[i];
-            maxAltitude = Math.max(maxAltitude, currentAltitude);
+        int max = 0;
+        int sum=0;
+        for(int i =0;i<gain.length;i++){
+            sum +=gain[i];
+            if(max<sum){
+                max = sum;
+            }
         }
-        
-        return maxAltitude;
+        return max;
     }
 }
